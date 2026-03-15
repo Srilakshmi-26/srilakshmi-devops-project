@@ -1,0 +1,10 @@
+Hello World!
+
+This is my first Git text file.
+
+Project: DevOps and Git Version Control
+Name: Sri Lakshmi
+Repository: srilakshmi-devops-project
+
+This file is created to demonstrate file tracking using Git.
+Git helps developers manage code versions and collaborate efficiently.
